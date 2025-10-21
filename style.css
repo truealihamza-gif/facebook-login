@@ -1,0 +1,30 @@
+/* p{
+    color: blue;
+    background-color: rgb(12, 222, 170);
+    border: 2px solid black;
+    
+}
+
+
+
+p{
+    color: red;
+}
+#mafia{
+    color: greenyellow;
+}
+p  {
+    color:blue;
+
+} */
+
+div {
+   color: rgb(150, 80, 100);
+}
+li > a {
+    color:#ffdfdf;
+}
+p{
+   opacity: 0.124;
+}
+
